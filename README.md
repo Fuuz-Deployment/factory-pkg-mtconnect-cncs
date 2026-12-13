@@ -5,7 +5,7 @@ simulator (`mtconnect-cnc`), which is [Part 1, Factory Sim MTConnect CNCs](https
 
 CNC machines served as MTConnect agents. Machine monitoring on MTConnect, which Fuuz reads with flows.
 
-The package adds 6 devices, 4 device subscriptions, 9 data flows and 4 screens to your tenant, bound to the device gateway the
+The package adds 6 devices, 10 data flows and 4 screens to your tenant, bound to the device gateway the
 [Factory Simulation Suite](https://marketplace.fuuz.com/apps/factory-simulation-suite) installs and pairs as `sims-gateway`.
 
 ## Install
@@ -17,7 +17,7 @@ The package adds 6 devices, 4 device subscriptions, 9 data flows and 4 screens t
 3. Pair the gateway once: open http://localhost:5990, sign in with your Fuuz email, password and domain, pick your
    tenant, keep the suggested gateway user email and click **Create/Log in user**. It pairs as `sims-gateway`.
 4. Install this package into the same tenant from the Fuuz Marketplace, or import
-   [Plant Sim MTConnect CNCs@1.2.3.fuuz](Plant%20Sim%20MTConnect%20CNCs@1.2.3.fuuz) from this repo.
+   [Plant Sim MTConnect CNCs@1.2.4.fuuz](Plant%20Sim%20MTConnect%20CNCs@1.2.4.fuuz) from this repo.
 5. Give yourself the **Plant Simulators** role, then open **FANUC Lathe Dashboard**. The simulator's own page (from the launch panel) walks
    through the same steps under **Connect to Fuuz**.
 
@@ -26,9 +26,8 @@ The package adds 6 devices, 4 device subscriptions, 9 data flows and 4 screens t
 - Devices: sims: MTConnect FANUC 0i-TF lathe, sims: MTConnect Haas VF-2 (NGC), sims: MTConnect Haas ST-20 (NGC), sims: MTConnect Mori NHX 5000, sims: MTConnect ingest (HTTP Server on the gateway), sims: MTConnect ingest client (posts into the HTTP Server)
 - Screens: Plant Sim FANUC Lathe Dashboard, Plant Sim Haas VF-2 Dashboard, Plant Sim Haas ST-20 Dashboard, Plant Sim Mori NHX 5000 Dashboard
 - Routes: FANUC Lathe Dashboard, Haas VF-2 Dashboard, Haas ST-20 Dashboard, Mori NHX 5000 Dashboard
-- Data flows: simsMtconnectPoll, simsMtconnectListener, simsIngestHealth, simsDeviceDashboard, simsNativeSeed, simsMtcFanucLatheLive, simsMtcHaasVf2Live, simsMtcHaasSt20Live, simsMtcMoriNhx5000Live
+- Data flows: simsMtconnectPoll, simsMtconnectListener, simsIngestHealth, simsDeviceDashboard, simsNativeSeed, simsMtcFanucLatheLive, simsMtcHaasVf2Live, simsMtcHaasSt20Live, simsMtcMoriNhx5000Live, simsMtconnectSubscriptions
 - Roles: Plant Simulators
-- Device subscriptions: 4
 
-Version 1.2.3. Built in [fuuz-plant-sim](https://github.com/Fuuz-Deployment/fuuz-plant-sim). For development, demos
+Version 1.2.4. Built in [fuuz-plant-sim](https://github.com/Fuuz-Deployment/fuuz-plant-sim). For development, demos
 and training, not for production use.
