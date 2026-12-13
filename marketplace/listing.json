@@ -11,14 +11,14 @@
       "alt": "Factory Sim MTConnect CNCs Package: the Fuuz package for the CNC machines (MTConnect) simulator"
     },
     "description": [
-      "Part 2 of 2. This Fuuz package connects your tenant to the CNC machines (MTConnect) simulator, which is Part 1 (the Factory Sim MTConnect CNCs listing) and runs in Docker on your own computer. It adds 6 devices, 4 device subscriptions, 9 data flows and 4 screens, bound to the device gateway the Factory Simulation Suite installs and pairs as sims-gateway.",
+      "Part 2 of 2. This Fuuz package connects your tenant to the CNC machines (MTConnect) simulator, which is Part 1 (the Factory Sim MTConnect CNCs listing) and runs in Docker on your own computer. It adds 6 devices, 10 data flows and 4 screens, bound to the device gateway the Factory Simulation Suite installs and pairs as sims-gateway.",
       "The simulator: cNC machines served as MTConnect agents. Use it for machine monitoring on MTConnect, which Fuuz reads with flows.",
       "Order of install: the Factory Simulation Suite once (installer, launch panel, gateway), then the simulator from the launch panel, pair the gateway with your tenant once, then this package into the same tenant."
     ],
     "highlights": [
       {
         "title": "Ready-made devices on sims-gateway",
-        "body": "6 devices, 4 device subscriptions, 9 data flows and 4 screens, already pointed at the simulator's ports on the suite's device gateway."
+        "body": "6 devices, 10 data flows and 4 screens, already pointed at the simulator's ports on the suite's device gateway."
       },
       {
         "title": "A live dashboard",
@@ -64,7 +64,7 @@
         "image": ""
       },
       {
-        "text": "Install this package (Plant Sim MTConnect CNCs@1.2.3.fuuz) into the same tenant.",
+        "text": "Install this package (Plant Sim MTConnect CNCs@1.2.4.fuuz) into the same tenant.",
         "image": ""
       },
       {
